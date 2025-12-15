@@ -1,0 +1,9 @@
+{
+  "name": "UniNexus",
+  "description": "A comprehensive university management portal for students, teachers, and administrators featuring smart timetables, exam management, and attendance tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "display-capture"
+  ]
+}
